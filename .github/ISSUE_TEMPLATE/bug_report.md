@@ -47,7 +47,7 @@ The token is displayed at the end of the debug process if you allow for uploadin
 
 [✓] Your debug token is: https://tricorder.pi-hole.net/wim5hft4rq
 
-Debug logs are visible ONLY to developers and support staff. They are not publically accessible and all logs are automatically deleted after 48 hours.
+Debug logs are visible ONLY to developers and support staff. They are not publicly accessible and all logs are automatically deleted after 48 hours.
 -->
 
 ### Screenshots
